@@ -19,3 +19,5 @@ grey + tan connectors: [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pino
 4 MB of internal flash and 256 KB of on-chip SRAM
 
 See also [rusefi78](rusefi78)
+
+https://www.youtube.com/shorts/rgvXWM_rNQI
