@@ -13,6 +13,10 @@ The **rusEFI CANbus to WiFi adapter** is a compact wireless interface designed s
 * **Plug-and-Play ECU Detection**: Automatically scans the CAN bus for a specific rusEFI "announce" packet. Upon detection, it automatically extracts and configures the required CAN IDs for IsoTP communication.
 * **Zero Configuration Network**: Operates as a standalone Wi-Fi Access Point with no complex login screens or setup required.
 
+### CANbus Configuration
+
+ECU announce: EID 0x770017
+
 ### Network and TunerStudio Configuration
 
 To connect your tuning software to the ECU, use the following network parameters:
