@@ -21,3 +21,5 @@ grey + tan connectors: [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pino
 See also [rusefi78](rusefi78)
 
 https://www.youtube.com/shorts/rgvXWM_rNQI
+
+Intro price plan is $300 for GPEC and $350 GPEC2A units flashed with rusEFI
