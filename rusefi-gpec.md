@@ -22,4 +22,4 @@ See also [rusefi78](rusefi78)
 
 https://www.youtube.com/shorts/rgvXWM_rNQI
 
-Intro price plan is $300 for GPEC and $350 GPEC2A units flashed with rusEFI
+Intro price plan is $300 for GPEC2 and $350 GPEC2A units flashed with rusEFI
