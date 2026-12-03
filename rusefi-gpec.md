@@ -1,5 +1,7 @@
 # rusEFI on GPEC hardware
 
+In order to run rusEFI on this hardware, we wipe these units completely clean. Meaning there is no Dodge CANbus to integrate with 8hp until we develop a separate add-on package, there is no Chrysler 6 speed transmission support until we develop a separate add-on package. 
+
 ## GPEC2
 
 grey + brown connectors: [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/dodge-gpec2/)
