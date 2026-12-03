@@ -30,7 +30,13 @@ Intro price plan is $300 for GPEC2 and $350 GPEC2A units flashed with rusEFI
 
 ## Connectors
 
-GPEC2A tan 1924939-1
+GPEC2/GPEC2A grey 1924939-1
+
+GPEC2A tan 1924941-2
+
+wire dress assembly 1924779-1
+
+smaller terminal 1924879-1 larger terminal 1924880-1
 
 ## Crank and coil types
 
