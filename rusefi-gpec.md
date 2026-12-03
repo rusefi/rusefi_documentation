@@ -25,3 +25,11 @@ See also [rusefi78](rusefi78)
 https://www.youtube.com/shorts/rgvXWM_rNQI
 
 Intro price plan is $300 for GPEC2 and $350 GPEC2A units flashed with rusEFI
+
+## Is this open source?
+
+A: core firmware is open source, but NXP port is not. You cannot make your own rusEFI GPEC units until you develop your own NXP port.
+
+## How can I change the firmware if it's closed source?
+
+A: two options: you either use Lua, or you contribute to open source code rusEFI
