@@ -85,6 +85,12 @@ To record a log:
 3. Open **Log Viewer** and choose **Open log…** to view the recording. You can
    also open the most recent log with **Logging > View Last Log**.
 
+For faster GPEC2A logging over CAN, select **Trigger** beside **Start Data
+Logging** and leave **Gauges** or **Tuning** open. The GPEC2A bundle requests
+the profile fields and the active gauges together in one CAN transaction when
+they fit. Choosing **Full** or opening a tab that needs all channels returns
+polling to the full output block.
+
 **Save tune** is enabled by default. It saves a copy of the tune from the start
 of recording beside the log and inside the `.mlg` file. It does not capture later
 tune changes in that same copy. Recording needs a live ECU connection; viewing a
