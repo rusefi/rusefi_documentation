@@ -1,5 +1,7 @@
 # rusEFI on GPEC hardware
 
+🔴Community support ONLY 🔴 https://www.facebook.com/groups/rusEfi 🔴 [Discord](https://github.com/rusefi/rusefi/wiki/Discord)🔴 [Commercial Support](https://www.shop.rusefi.com/shop/p/details-about-rusefi-ecu-technical-support) 🔴
+
 In order to run rusEFI on this hardware, we wipe these units completely clean. Meaning there is no Dodge CANbus to integrate with 8hp until we develop a separate add-on package, there is no Chrysler 6 speed transmission support until we develop a separate add-on package. 
 
 ## GPEC2
@@ -25,6 +27,14 @@ See also [rusefi78](rusefi78)
 https://www.youtube.com/shorts/rgvXWM_rNQI
 
 Intro price plan is $300 for GPEC2 and $350 GPEC2A units flashed with rusEFI
+
+## Connectors
+
+GPEC2A tan 1924939-1
+
+## Crank and coil types
+
+GPEC uses all hall inputs, all dumb coil outputs. We have https://rusefi.com/docs/pinouts/gpec-shifter/ conversion board
 
 ## Is this open source?
 
