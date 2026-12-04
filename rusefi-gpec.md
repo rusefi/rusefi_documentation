@@ -49,3 +49,8 @@ A: core firmware is open source, but NXP port is not. You cannot make your own r
 ## How can I change the firmware if it's closed source?
 
 A: two options: you either use Lua, or you contribute to open source code rusEFI
+
+## Does this control my Caravan 62TE automatic transmission
+
+A: at this point we have no plans to support direct transmission control, only CANbus like 8hp
+
