@@ -54,3 +54,6 @@ A: two options: you either use Lua, or you contribute to open source code rusEFI
 
 A: at this point we have no plans to support direct transmission control, only CANbus like 8hp
 
+<img width="452" height="451" alt="image" src="https://github.com/user-attachments/assets/dde66089-4e74-4380-afca-a22f178f9b9e" />
+
+
