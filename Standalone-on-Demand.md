@@ -13,6 +13,8 @@ Design services start at $40K, with two iterations of ten units included. CAN bu
 * Interested in GDI? Let's talk!
 * Four months turnaround time
 
+See also [Integration-services](Integration-services)
+
 Powered by [Hellen One Platform](Hellen-One-Platform)
 
 ![Hellen One Logo](Hardware-files/Hellen/hellen-one-logo-300.jpg)
