@@ -1,5 +1,7 @@
 # rusEFI on GPEC hardware
 
+available at [💲rusEFI Store💲](https://www.shop.rusefi.com/shop/p/gpec2a)
+
 🔴Community support ONLY 🔴 https://www.facebook.com/groups/rusEfi 🔴 [Discord](https://github.com/rusefi/rusefi/wiki/Discord)🔴 [Commercial Support](https://www.shop.rusefi.com/shop/p/details-about-rusefi-ecu-technical-support) 🔴
 
 In order to run rusEFI on this hardware, we wipe these units completely clean. Meaning there is no Dodge CANbus to integrate with 8hp until we develop a separate add-on package, there is no Chrysler 6 speed transmission support until we develop a separate add-on package. 
