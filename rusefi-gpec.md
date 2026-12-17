@@ -6,6 +6,14 @@ In order to run rusEFI on this hardware, we wipe these units completely clean. M
 
 [🆕tuning sofrware🆕](https://rusefi.com/fw-private/rusefi_bundle_gpec2a_obfuscated_public.zip)
 
+At the moment we support SLCAN and PCAN CANbus dongles for access.
+
+## GPEC2A
+
+grey + tan connectors: [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/dodge-gpec2a/)
+
+4 MB of internal flash and 256 KB of on-chip SRAM 🟢 better RAM, better Lua potential 🟢
+
 ## GPEC2
 
 grey + brown connectors: [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/dodge-gpec2/)
@@ -13,12 +21,6 @@ grey + brown connectors: [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pi
 2010–2014: Grand Cherokee WK2 / Wrangler JK-FL (2010), 300C LD / Charger LD / Durango WK2
 
 3 MB of internal flash and 128 KB of on-chip SRAM 🔴low RAM, not much Lua potential 🔴
-
-## GPEC2A
-
-grey + tan connectors: [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/dodge-gpec2a/)
-
-4 MB of internal flash and 256 KB of on-chip SRAM 🟢 better RAM, better Lua potential 🟢
 
 ## GPEC3
 
