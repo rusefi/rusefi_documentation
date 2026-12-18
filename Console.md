@@ -160,11 +160,16 @@ connections.
 * **PCAN on Windows:** install the PEAK driver and connect the adapter to the
   ECU's CAN wiring.
 * **SocketCAN on Linux:** set up the CAN interface with the correct bus speed
-  before starting rusEFI tuner.
+  before starting rusEFI tuner. candleLight adapters use SocketCAN (`gs_usb`),
+  not SLCAN; see [CAN hardware options](CAN#hardware-options).
+* **candleLight on Windows x64:** [plug in the adapter](CAN#candlelight-adapters).
+  Windows normally loads WinUSB automatically.
 
 At startup, the application connects automatically when it finds one available
 ECU. If several are found, select the one you want on the **Connect** screen.
-Detecting an adapter alone is not enough—the ECU must respond through it.
+
+If **Detected candleLight: scanning for ECU** stays on screen, check ECU
+power, CAN wiring, termination and the 500 kbit/s bitrate.
 
 SLCAN serial-to-CAN adapters need separate setup. The **SLCAN Sniffer** tab is
 for viewing CAN traffic, not for establishing a tuning connection to the ECU.
@@ -260,7 +265,7 @@ The red line is the absolute time scale, with one line every 20 ms.
 When supported by the connected ECU, rusEFI tuner shows the **SLCAN Sniffer**
 tab for viewing CAN traffic. For details on connecting an adapter or capturing
 traffic with MCP, see [MCP capture through the built-in
-sniffer](Dev-Console-Implementation.md#mcp-capture-through-the-built-in-sniffer).
+sniffer](Dev-Console-Implementation#mcp-capture-through-the-built-in-sniffer).
 
 ## FAQ
 

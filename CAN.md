@@ -27,7 +27,8 @@ Note: We support OBD2 pretty much exclusively for gauges/dashes/apps/etc, not re
 * rusEFI vehicle-specific communication
 * rusEFI ECU bootloader OpenBLT TX 667h, RX 7E1h
 * rusEFI CAN GPIO
-* rusEFI [TS over CAN](TS-over-CAN) 0x100 0x102
+* rusEFI [TS over CAN](TS-over-CAN): standard IDs 0x710 (tuner to ECU) and
+  0x720 (ECU to tuner); board configurations may override these IDs
 * rusEFI GDI comms [0xBB20 0xBB30](https://github.com/rusefi/libfirmware/blob/master/can/can_common.h)
 * rusEFI bench-test protocol 0x770000 base address
 
@@ -88,14 +89,34 @@ PCAN-USB works with rusEFI tuner on Windows (PEAK driver) and on macOS: PEAK has
 
 FW images & legacy PCAN driver see <https://github.com/rusefi/rusefi_external_utils/tree/master/CAN>
 
+### candleLight adapters
+
+**Windows x64** (tuner builds with candleLight support):
+
+1. Plug in one candleLight adapter. Windows normally loads WinUSB automatically.
+2. Close other CAN tools and connect the adapter to the ECU's 500 kbit/s CAN bus.
+3. Power the ECU and start the [tuner](Console#connecting-over-can).
+   If prompted, select `candleLight:<device>` and click **Connect**.
+
+Use this connection for tuning or the [TunerStudio proxy](TS-over-CAN), not
+OpenBLT updates.
+
+If your CANable appears as a COM port, it may be running SLCAN. Check the
+[supported hardware](https://github.com/candle-usb/candleLight_fw#limitations)
+before installing [candleLight firmware](https://canable.io/getting-started.html#alt-firmware)
+for your exact board.
+
+**Linux:** Use SocketCAN (`gs_usb`). For a stock uaEFI, run
+`sudo ip link set can0 up type can bitrate 500000` before starting the tuner.
+
 ## ELI5 CAN sniffer
 
-Actually not just sniffer (receive) but plain bi-directional CANbus device 
+Tuning requires a bidirectional adapter. A listen-only sniffer cannot send requests.
 
 Problem: there is no perfect USB dongle
 
 * SLCAN is text protocol, meaning it has limited maximum throughput (CANable line of devices)
-* GS_USB is binary protocol without that performance latency, but Windows drivers are a mess, right? (think candleLight)
+* `gs_usb` is the binary USB protocol used by [candleLight](#candlelight-adapters).
 * say PCAN has nice Windows DLL but legit devices start at around $200
 * well, technically J2534 has plain CANbus - but I am still very confused about 64 bit Windows J2534 DLLs
 
