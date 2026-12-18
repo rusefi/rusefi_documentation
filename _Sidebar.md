@@ -40,6 +40,7 @@
 - [Trigger - Troubleshooting](Trigger)
 - [Cranking](Cranking)
 - [Idle Control](Idle-Control)
+- [Idle Control Basics](Idle-Control-Basics)
 
 ### Fuel
 
@@ -73,6 +74,11 @@
 - [CAN Bus](CAN)
 - [Digital Dash](Digital-Dash)
 - [Bluetooth](Bluetooth)
+
+## How It Works
+
+- [Open And Closed Loop](Open-And-Closed-Loop)
+- [Idle Controller States](Idle-Controller-States)
 
 ## ECU Hardware
 

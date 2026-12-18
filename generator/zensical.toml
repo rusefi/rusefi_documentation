@@ -75,6 +75,7 @@ nav = [
     {"Trigger - Setting Offset" = "How-Do-I-Set-My-Trigger-Offset.md"},
     {"Trigger - Troubleshooting" = "Trigger.md"},
     {"Idle Control" = "Idle-Control.md"},
+    {"Idle Control Basics" = "Idle-Control-Basics.md"},
     {"Electronic Throttle" = "Electronic-Throttle-Body.md"},
     {"Logging" = "Logging-Guide.md"},
     {"Wideband Oxygen Sensors" = "Wide-Band-Sensors.md"},
@@ -95,6 +96,10 @@ nav = [
     {"Digital Dash" = "Digital-Dash.md"},
     {"Bluetooth" = "Bluetooth.md"},
     {"Multispark" = "Multi-Spark.md"}
+  ]},
+  {"How It Works" = [
+    {"Open And Closed Loop" = "Open-And-Closed-Loop.md"},
+    {"Idle Controller States" = "Idle-Controller-States.md"}
   ]},
   {"ECU Hardware" = [
     {"rusEFI Hardware Overview" = "Hardware.md"},
