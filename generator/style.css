@@ -26,3 +26,37 @@ rst-content .toctree-wrapper > p.caption, .rst-content h1, .rst-content h2, .rst
 .frontpage tbody {
 	display: none;
 }
+
+/* rusEFI figures: Mermaid diagrams in the rusEFI look. Append to rusefi_documentation generator/style.css.
+   Colors from media/tokens.yaml (light = default scheme, dark = slate). Rules: knowledge/DESIGN.md. */
+[data-md-color-scheme="default"] {
+  --md-mermaid-node-bg-color: #FFFFFF;
+  --md-mermaid-node-fg-color: #252A2B;
+  --md-mermaid-edge-color: #252A2B;
+  --md-mermaid-label-fg-color: #252A2B;
+  --md-mermaid-label-bg-color: #FFFFFF;
+}
+[data-md-color-scheme="slate"] {
+  --md-mermaid-node-bg-color: var(--md-default-bg-color);
+  --md-mermaid-node-fg-color: #E6E8EA;
+  --md-mermaid-edge-color: #E6E8EA;
+  --md-mermaid-label-fg-color: #E6E8EA;
+  --md-mermaid-label-bg-color: var(--md-default-bg-color);
+}
+/* A Mermaid diagram inside <figure>: the theme sizes a figure to its content (width: fit-content), the diagram
+   (width 100%) has no width of its own, so the figure shrinks to its caption (max 24rem) and scales the diagram
+   down with it. Give such a figure the full column, as an image gets from its width attribute. */
+.md-typeset figure:has(> .mermaid) {
+  width: 100%;
+  overflow-x: auto;
+}
+/* Phones: a diagram designed at about 720 px would shrink to under half and its 16 px labels to about 7 px.
+   Below 560 px it stops shrinking (labels about 12 px) and scrolls sideways, like a wide table; the caption
+   stays in view. No effect when the column is wider than 560 px. */
+.md-typeset figure > .mermaid {
+  min-width: 560px;
+}
+.md-typeset figure:has(> .mermaid) > figcaption {
+  position: sticky;
+  left: 0;
+}
