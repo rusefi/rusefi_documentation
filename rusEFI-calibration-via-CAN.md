@@ -41,6 +41,7 @@ genuine PEAK PCAN-USB, [keep the PEAK firmware](#pcan).
    [reconnect](#connect-with-candlelight).
 
 ## PCAN
+It works! https://www.youtube.com/watch?v=Mwgq26M5-JY
 
 For a genuine PCAN-USB on Windows, install the [PEAK driver](https://www.peak-system.com/),
 connect the adapter to the ECU and select `PCAN` in the tuner if prompted.
