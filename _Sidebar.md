@@ -93,6 +93,7 @@
 - [super uaEFI](super-uaEFI)
 - [rusEFI Huge](rusEFI-Huge)
 - [Power4GDI](Power4GDI)
+- [uaBrain](uaBrain)
 
 ### Plug-and-Play ECUs
 
