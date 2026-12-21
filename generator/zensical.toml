@@ -110,7 +110,8 @@ nav = [
       {"uaEFI 121" = "uaefi121.md"},
       {"super uaEFI" = "super-uaEFI.md"},
       {"rusEFI Huge" = "rusEFI-Huge.md"},
-      {"Power4GDI" = "Power4GDI.md"}
+      {"Power4GDI" = "Power4GDI.md"},
+      {"uaBrain" = "uaBrain.md"}
     ]},
     {"Plug-and-Play ECUs" = [
       {"Honda OBD1" = "uaEFI-Honda-OBD1.md"},
