@@ -17,7 +17,7 @@ __Software:__ [📦 Huge firmware (release)](https://github.com/rusefi/rusefi/re
 ## Specs
 
 * [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/hellen/alphax-platinum/)
-* One of the eight [universal units we offer](Hardware)
+* One of  [universal units we offer](Hardware)
 
 ### Ignition and injection
 
@@ -185,7 +185,7 @@ Early prototype - it was even larger!
 
 ## Related pages
 
-* [Hardware](Hardware) - all eight universal units
+* [Hardware](Hardware) - all universal units
 * [ECU Comparison](ECU-Comparison) - all boards side by side
 * [super-uaEFI](super-uaEFI) - smaller sibling with the same 120-pin Superseal plugs
 * [Power4GDI](Power4GDI) - 4-cylinder gasoline direct injection

@@ -60,3 +60,136 @@ rst-content .toctree-wrapper > p.caption, .rst-content h1, .rst-content h2, .rst
   position: sticky;
   left: 0;
 }
+
+/* rusEFI board map on the Hardware page: boards by number of cylinders (x) and project complexity (y).
+   Same layout as the shop Getting started page. Append to rusefi_documentation generator/style.css.
+   Theme colors come from the wiki theme variables, so it works in the light and dark schemes. */
+.md-typeset .board-map { margin: 1em 0 1.5em; container: board-map / inline-size; }
+.md-typeset .board-map .bm-note { margin: 0 0 .8em; color: var(--md-default-fg-color--light); }
+.md-typeset .board-map .bm-plot {
+  display: grid;
+  grid-template-columns: 1.6em repeat(6, minmax(0, 1fr));
+  column-gap: .35em;
+  row-gap: .7em;
+}
+.md-typeset .board-map .bm-y {
+  grid-column: 1;
+  grid-row: 1 / 7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: .7em;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .board-map .bm-line { flex: 1; width: 2px; margin: .8em 0 .4em; background: var(--md-default-fg-color); position: relative; }
+.md-typeset .board-map .bm-line::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -4px;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 8px solid var(--md-default-fg-color);
+}
+.md-typeset .board-map .bm-lbl {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  margin-bottom: .4em;
+  font-size: 1.15em;
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+  white-space: nowrap;
+}
+.md-typeset .board-map .bm-col { grid-row: 1 / 7; background: var(--md-default-fg-color--lightest); border-radius: 6px; }
+.md-typeset .board-map .bm-tier {
+  grid-column: 2 / 8;
+  grid-row: 2 / 5;
+  margin: -.35em -.2em;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  padding-left: .75em;
+  border: 1.5px dashed var(--md-default-fg-color--lighter);
+  border-radius: 8px;
+  font-size: .8em;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .board-map .bm-tier span { max-width: 30%; }
+
+/* families: orange = uaEFI family, graphite = large, dark orange = small, grey = build your own */
+.md-typeset .board-map .k-ua    { --k: #F15A24; --kt: #FDE7DE; --kd: #B8441A; }
+.md-typeset .board-map .k-large { --k: var(--md-default-fg-color); --kt: #E4E6E6; --kd: #252A2B; }
+.md-typeset .board-map .k-small { --k: #B8441A; --kt: #F3DDD3; --kd: #8F3412; }
+.md-typeset .board-map .k-diy   { --k: #8A8F90; --kt: #EEEEEE; --kd: #555555; }
+
+.md-typeset .board-map a.bm-card {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+  display: flow-root;
+  padding: .6em .7em .6em .6em;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 5px solid var(--k);
+  border-radius: 6px;
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+  container-type: inline-size;
+}
+.md-typeset .board-map a.bm-card:hover { border-color: var(--k); box-shadow: 0 2px 8px rgba(37, 42, 43, .15); }
+.md-typeset .board-map .bm-card img {
+  float: left;
+  width: 64px;
+  height: 48px;
+  margin: 0 .6em .25em 0;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--md-default-fg-color--lightest);
+}
+.md-typeset .board-map .bm-txt { display: block; overflow: hidden; }
+.md-typeset .board-map .bm-name { display: block; font-size: 1em; font-weight: 700; line-height: 1.3; color: var(--md-default-fg-color); }
+.md-typeset .board-map .bm-cyl {
+  display: inline-block;
+  margin-left: .4em;
+  padding: 0 .55em;
+  border-radius: 10px;
+  background: var(--kt);
+  color: var(--kd);
+  font-size: .75em;
+  font-weight: 700;
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+.md-typeset .board-map .bm-desc { display: block; margin-top: .2em; font-size: .8em; line-height: 1.4; color: var(--md-default-fg-color--light); }
+@container (max-width: 230px) {
+  .md-typeset .board-map .bm-card img { width: 48px; height: 36px; }
+  .md-typeset .board-map .bm-card .bm-txt { overflow: visible; }
+}
+.md-typeset .board-map .bm-x { grid-row: 7; text-align: center; font-size: .9em; color: var(--md-default-fg-color); }
+.md-typeset .board-map .bm-xtitle { margin: .1em 0 0 2em; text-align: center; font-size: .85em; font-weight: 700; color: var(--md-default-fg-color); }
+
+/* grid positions: columns are 1, 2, 4, 6, 8, 12 cylinders */
+.md-typeset .board-map .c1 { grid-column: 2; } .md-typeset .board-map .c2 { grid-column: 3; } .md-typeset .board-map .c4 { grid-column: 4; }
+.md-typeset .board-map .c6 { grid-column: 5; } .md-typeset .board-map .c8 { grid-column: 6; } .md-typeset .board-map .c12 { grid-column: 7; }
+.md-typeset .board-map .p-huge  { grid-column: 4 / 8; grid-row: 1; }
+.md-typeset .board-map .p-brain { grid-column: 4 / 6; grid-row: 2; }
+.md-typeset .board-map .p-super { grid-column: 4 / 6; grid-row: 3; }
+.md-typeset .board-map .p-121   { grid-column: 4 / 6; grid-row: 4; }
+.md-typeset .board-map .p-uaefi { grid-column: 2 / 6; grid-row: 5; }
+.md-typeset .board-map .p-nano  { grid-column: 2 / 4; grid-row: 6; }
+
+/* narrow column (phones): a list of cards, smallest first */
+.md-typeset .board-map .bm-mob { display: none; }
+@container board-map (max-width: 620px) {
+  .md-typeset .board-map .bm-plot { display: flex; flex-direction: column; gap: .6em; }
+  .md-typeset .board-map .bm-y, .md-typeset .board-map .bm-col, .md-typeset .board-map .bm-tier,
+  .md-typeset .board-map .bm-x, .md-typeset .board-map .bm-xtitle, .md-typeset .board-map .bm-desk { display: none; }
+  .md-typeset .board-map .bm-mob { display: inline; }
+  .md-typeset .board-map .p-nano { order: 1; }
+  .md-typeset .board-map .p-uaefi { order: 2; }
+  .md-typeset .board-map .p-121 { order: 3; }
+  .md-typeset .board-map .p-super { order: 4; }
+  .md-typeset .board-map .p-brain { order: 5; }
+  .md-typeset .board-map .p-huge { order: 6; }
+}

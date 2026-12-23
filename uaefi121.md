@@ -17,7 +17,7 @@ __Software:__ [📦 uaEFI 121 firmware (release)](https://github.com/rusefi/ruse
 ## Specs
 
 * [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/hellen/uaefi121/)
-* One of the eight [universal units we offer](Hardware)
+* One of  [universal units we offer](Hardware)
 * TL,DR: uaEFI with a couple of extra outputs, automotive header and metal enclosure
 
 ### Ignition and injection
@@ -54,8 +54,6 @@ __Software:__ [📦 uaEFI 121 firmware (release)](https://github.com/rusefi/ruse
 * 121-pin automotive header (40P + 81P), see [Connectors](#connectors)
 * Metal enclosure option, see [Models](#models)
 * Comes WITHOUT waterproofing considerations - please add your own potting!
-
-free open source firmware - support us at <https://www.patreon.com/rusefi>
 
 ## Models
 
@@ -128,7 +126,7 @@ One 121-pin automotive header made of two sections, 40 + 81 pins. It ships with 
 | 71-80, 106-107 | +5 V sensor supplies |
 | 3, 23-24, 114-116, 120 | Power and ground |
 
-Every pin, with its function: [interactive pinout](https://rusefi.com/docs/pinouts/hellen/uaefi121/).
+Pins and their functions: [interactive pinout](https://rusefi.com/docs/pinouts/hellen/uaefi121/).
 
 ### Crimp kit
 
@@ -230,7 +228,7 @@ it's alive!
 * [uaEFI](uaEFI) - the parent board
 * [super-uaEFI](super-uaEFI) - sibling with STM32F7 for larger Lua scripts and motorsport Superseal headers
 * [rusEFI Huge](rusEFI-Huge) - proper 8-cylinder sequential ignition
-* [Hardware](Hardware) - all eight universal units
+* [Hardware](Hardware) - all universal units
 * [ECU Comparison](ECU-Comparison) - all boards side by side
 * [OEM 121 pin connectors](OEM-121-pin-connectors) - the two 121-pin connector styles
 

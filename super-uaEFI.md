@@ -17,7 +17,7 @@ __Software:__ [📦 super-uaEFI firmware (release)](https://github.com/rusefi/ru
 ## Specs
 
 * [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/super-uaefi/)
-* One of the eight [universal units we offer](Hardware)
+* One of  [universal units we offer](Hardware)
 
 ### Ignition and injection
 
@@ -110,52 +110,32 @@ super-uaEFI uses a 120-pin TE Superseal connector split into four plugs. Looking
 
 These are the same four harness plugs as on [rusEFI Huge](rusEFI-Huge), but on the ECU they sit in a different order and the pins carry different functions: a harness made for one board is not wired for the other.
 
-Pins and their functions: [interactive pinout](https://rusefi.com/docs/pinouts/super-uaefi/). Pin numbers below link to it.
-
-| Outputs | Pins |
+| Pins | What is on them |
 |---|---|
-| Injectors 1 to 6 | [13B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=13B), [12B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=12B), [11B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=11B), [10B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=10B), [9B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=9B), [8B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=8B) |
-| Injectors 7 and 8 | [19B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=19B), [18B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=18B) |
-| Ignition 1 to 6 | [2B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=2B), [3B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=3B), [4B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=4B), [5B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=5B), [6B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=6B), [7B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=7B) |
-| H-bridge 1 (+, -) | [7D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=7D), [6D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=6D) |
-| H-bridge 2 (+, -) | [5D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=5D), [4D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=4D) |
-| Low-side 1 to 3 | [20B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=20B), [21B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=21B), [22B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=22B) |
-| Low-side 4 to 6 (30C main relay; 29C and 30C always-hot capable) | [31C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=31C), [30C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=30C), [29C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=29C) |
-| High-side | [20D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=20D) |
+| 2B-7B | 6 ignition outputs |
+| 8B-13B, 18B-19B | Injectors 1 to 8 |
+| 20B-22B, 29C-31C | 6 low-side outputs (30C main relay) |
+| 20D | High-side output |
+| 4D-7D | 2 H-bridges |
+| 10D-13D | 2 VR inputs |
+| 8A-9A, 16A-17A, 25B, 24D-26D | Hall, flex fuel and switch inputs |
+| 5A-7A, 13A-15A, 26B | Analog inputs: MAP, TPS 1 and 2, AIN 1 and 2, pedal 1 and 2 |
+| 11A-12A | Coolant and intake air temperature |
+| 9D | Knock |
+| 27C-28C | EGT (option) |
+| 1C | Ignition switch |
+| 18D-19D | CAN |
+| 12C-15C | USB and program button |
+| 1D-3D, 8D, 15D | Wideband 1 |
+| 5C-9C | Wideband 2 |
+| 1A-4A, 10A, 18A-22A, 16B-17B | +5 V sensor supplies |
+| 23A-34A, 23B-24B, 16D, 23D | Sensor grounds |
+| 26C | +12 V battery, hot at all times |
+| 10C | +12 V from the main relay, for the H-bridges |
+| 2C, 11C, 18C, 22D | +12 V outputs from the main relay |
+| 15B, 21C-22C, 17D | Power ground |
 
-| Inputs | Pins |
-|---|---|
-| VR, MAX9924 (+, -), crank by default | [11D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=11D), [10D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=10D) |
-| VR, discrete (+, -) | [13D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=13D), [12D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=12D) |
-| Hall 1 to 3 | [8A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=8A), [17A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=17A), [9A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=9A) |
-| Flex fuel | [25B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=25B) |
-| Switch inputs 1 to 3 | [24D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=24D), [25D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=25D), [26D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=26D) |
-| Analog or digital input | [16A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=16A) |
-| MAP (external sensor) | [26B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=26B) |
-| Throttle position 1 and 2 | [5A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=5A), [15A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=15A) |
-| Pedal position 1 and 2 | [13A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=13A), [7A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=7A) |
-| AIN 1 and 2 | [14A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=14A), [6A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=6A) |
-| Coolant and intake air temperature | [11A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=11A), [12A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=12A) |
-| Knock | [9D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=9D) |
-| EGT (+, -) | [27C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=27C), [28C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=28C) |
-| Ignition switch (key) voltage | [1C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=1C) |
-
-| Power and communication | Pins |
-|---|---|
-| +12 V battery, hot at all times | [26C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=26C) |
-| +12 V from the main relay, input for the H-bridges | [10C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=10C) |
-| +12 V from the main relay, output | [2C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=2C), [11C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=11C), [18C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=18C), [22D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=22D) |
-| Power ground | [15B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=15B), [21C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=21C), [22C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=22C), [17D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=17D) |
-| +5 V sensor supply | [1A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=1A) to [4A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=4A), [10A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=10A), [18A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=18A) to [22A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=22A), [16B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=16B), [17B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=17B) |
-| Sensor ground | [23A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=23A) to [34A](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=34A), [23B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=23B), [24B](https://rusefi.com/docs/pinouts/super-uaefi/?connector=main&pin=24B), [16D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=16D), [23D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=23D) |
-| CAN high, low | [19D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=19D), [18D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=18D) |
-| USB VBUS, D-, D+ | [12C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=12C), [13C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=13C), [14C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=14C) |
-| Program button | [15C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=15C) |
-| Wideband 1, see [Wideband sensors](#wideband-sensors) | [15D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=15D), [2D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=2D), [3D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=3D), [8D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=8D), [1D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=1D) |
-| Wideband 2, see [Wideband sensors](#wideband-sensors) | [5C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=5C) to [9C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=9C) |
-| Wideband controller programming (SWD, SWC) | [21D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=21D), [14D](https://rusefi.com/docs/pinouts/super-uaefi/?connector=26-4&pin=14D), [3C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=3C), [4C](https://rusefi.com/docs/pinouts/super-uaefi/?connector=34-4&pin=4C) |
-
-Not in the pinout: 1B, 14B, 16C, 17C, 19C, 20C, 23C to 25C, 32C to 34C.
+Pins and their functions: [interactive pinout](https://rusefi.com/docs/pinouts/super-uaefi/).
 
 ### Crimp kit
 
@@ -238,7 +218,7 @@ __A:__ No. The processor pins a second CAN bus would use drive injectors 7 and 8
 * [rusEFI Huge](rusEFI-Huge) - same four Superseal plugs, up to 12 cylinders, two CAN buses
 * [Superseal adapters](SUPERSEAL-adapters) - adapter boards from OEM ECU connectors to Superseal
 * [TE/AMP Superseal](TE-AMP-Superseal) - Superseal plugs and headers
-* [Hardware](Hardware) - all eight universal units
+* [Hardware](Hardware) - all universal units
 * [ECU Comparison](ECU-Comparison) - all boards side by side
 
 🔴 [Commercial Support](https://www.shop.rusefi.com/shop/p/details-about-rusefi-ecu-technical-support) 🔴
