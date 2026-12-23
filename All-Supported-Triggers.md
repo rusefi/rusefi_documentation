@@ -752,6 +752,8 @@ Use this cam trigger with special 3+0 symmetrical crank trigger.
 
 ## Nissan
 
+We do not support 360 slots CAS wheel, you would have to swap it into one of the aftermarket options.
+
 ### NISSAN_QR25
 
 QR25 crank, 36-2-2 (two groups of 16 teeth).
