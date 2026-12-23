@@ -64,3 +64,6 @@ A: at this point we have no plans to support direct transmission control, only C
 
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/ffb25609-7bf7-4e7f-be6e-427abc582f62" />
 
+LIN
+
+<img width="768" height="573" alt="image" src="https://github.com/user-attachments/assets/90b17711-3dec-425f-b598-8ad1660b71e7" />
