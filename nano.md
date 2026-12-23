@@ -17,7 +17,7 @@ __Software:__ [📦 nano firmware (release)](https://github.com/rusefi/rusefi/re
 ## Specs
 
 * [⏩ Interactive Pinout ⏪](https://rusefi.com/docs/pinouts/nano/)
-* One of the eight [universal units we offer](Hardware)
+* One of  [universal units we offer](Hardware)
 * 🔴 DESIGNED FOR INDUCTIVE IGNITION 🔴
 * 🔴 NOT COMPATIBLE WITH CDI 🔴
 
@@ -43,7 +43,7 @@ __Software:__ [📦 nano firmware (release)](https://github.com/rusefi/rusefi/re
 * SD card logging
 * One [CAN bus](CAN)
 * USB-C for online tuning
-* Standard memory for [Lua scripts](Lua-Scripting); for larger scripts see [super-uaEFI](super-uaEFI)
+* Standard memory for [Lua scripts](Lua-Scripting); for larger scripts see [uaEFI PRO](uaEFI#uaefi-vs-uaefi-pro)
 
 ### Physical
 
@@ -160,7 +160,7 @@ __A:__ No, there is no H-bridge on this board. For those see [uaEFI](uaEFI).
 
 * [uaEFI](uaEFI) - up to 6 cylinders, with on-board wideband, knock and electronic throttle
 * [Purple Gateway](purple-gateway) - looks similar, but it is a transmission gateway
-* [Hardware](Hardware) - all eight universal units
+* [Hardware](Hardware) - all universal units
 * [ECU Comparison](ECU-Comparison) - all boards side by side
 * [TE/AMP Superseal](TE-AMP-Superseal) - Superseal connector part numbers
 
