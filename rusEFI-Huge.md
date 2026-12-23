@@ -90,7 +90,7 @@ Huge uses a 120-pin TE Superseal connector split into four plugs. Looking straig
 | C | 34 | [4-1437290-1](https://www.te.com/usa-en/product-4-1437290-1.html) | 12 ignition outputs, 4 H-bridges, 3 high-side, low-side 3 to 7, both CAN buses, grounds |
 | D | 26 | [3-1437290-8](https://www.te.com/usa-en/product-3-1437290-8.html) | 12 injectors, VVT 1 to 4, fuel pump, fan, main relay, nitrous, tachometer, boost, low-side 1 and 2, grounds |
 
-Every pin, with its function: [interactive pinout](https://rusefi.com/docs/pinouts/hellen/alphax-platinum/).
+Pins and their functions: [interactive pinout](https://rusefi.com/docs/pinouts/hellen/alphax-platinum/).
 
 ### Crimp kit
 
