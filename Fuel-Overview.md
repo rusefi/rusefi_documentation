@@ -181,7 +181,7 @@ In **Overrun/Decel Fuel Cut**, enable **Fuel Cutoff** and choose **Fuel cut on**
 | Mode | Cut request |
 | --- | --- |
 | Overrun | Closed throttle with RPM and vehicle speed above their entry thresholds; fuel returns below the restore thresholds. |
-| Decel | The enabled [Engine State Machine](Engine-State-Machine) reports Decelerating, or its RPM-rate fallback qualifies without a configured vehicle-speed sensor. |
+| Decel | The [Engine State Machine](Engine-State-Machine) reports Decelerating, or its RPM-rate fallback qualifies without a configured vehicle-speed sensor. |
 | Both | Either Overrun or Decel qualifies. |
 
 Overrun is the default. **Overrun requires detected gear** is off by default;
@@ -189,7 +189,7 @@ when enabled it requires a valid detected gear greater than zero. Neutral,
 unknown and failed gear detection prevent overrun fuel cut. Configure the
 [gear detector](Vehicle-Speed-Sensor#gear-detection) before enabling this option.
 
-Decel needs **Enable Engine State Machine** and a positive **Decel RPM rate
+Decel needs a positive **Decel RPM rate
 threshold**. With valid vehicle speed, the SM classifies Decelerating when RPM
 falls fast enough and detected gear is a valid zero, subject to its primary-state
 priorities. Without a configured speed sensor, DFCO directly compares falling

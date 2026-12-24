@@ -1,8 +1,14 @@
 # Engine state machine
 
-Open **Advanced → Engine State Machine** to enable operating-state reporting and
-shift recognition. It is disabled by default. The settings are stored on the
-main configuration page.
+The engine state machine reports the engine's operating state and recognizes
+shifts. It always runs; features which use its output have their own enable
+settings. Open **Advanced → Engine State Machine** to tune it. The settings are
+stored on the main configuration page.
+
+When rusEFI Tuner updates a tune which had the state machine disabled, it also
+turns off State based STFT, WOT Enrichment and Decel fuel cut, because they had
+no effect in that tune. Enable them again if you want to use them. If you load
+such a tune in TunerStudio instead, check these settings yourself.
 
 The primary states are Off, Cranking, Afterstart, Idle, Coasting, Transient,
 WOT, Cruising, Overrun, Accelerating and Decelerating. Separate flags report
@@ -57,7 +63,7 @@ more than three seconds expires it. **Shift latch hold time** can keep a confirm
 flag active after the window closes, and **Relatch on Clutch Down** can extend
 that hold. Clutch Up at rest always cancels the shift flag.
 
-Disabling the state machine, stopping the engine, or burning settings clears
+Stopping the engine or burning settings clears
 its state and history. Losing required vehicle speed cancels shift recognition.
 Reset preserves the current clutch-switch levels, so burning settings with a
 held pedal does not create a new shift or revive one that already timed out.
@@ -75,10 +81,14 @@ features that consume them.
 | WOT | Power |
 | Other states | Cruise |
 
-Existing cell gains, limits and learning gates still apply. Turning either
-enable off restores RPM/load-based cell selection.
+Existing cell gains, limits and learning gates still apply. Turning
+it off restores RPM/load-based cell selection.
 
 ## Logging
+
+The current state is shown by name on the main dashboard and in the Engine State
+Machine, Ghost Cam, WOT Enrichment, fuel cutoff (DFCO) and short term fuel trim
+dialogs. Active shifts and launch control are shown in place of the primary state.
 
 Log `engineSmCurrentState`, the individual `engineSmIs*` flags,
 `engineSmRpmRate`, and `engineSmShiftAccumulator`. The displayed integer includes
