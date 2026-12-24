@@ -57,12 +57,33 @@ version or changing automatic app updates.
 |---|---|
 | [Gauges](#gauges) | View live gauges and graphs from a connected ECU. |
 | [Tuning](#editing-settings) | Find and edit calibration settings. |
+| [VE Autotune](#ve-autotune) | Review VE corrections from live mixture readings. |
 | [Messages](#messages) | Read ECU text and send rusEFI commands. |
 | [Log Viewer](#log-viewer) | Open and explore a saved `.mlg` or `.msl` recording. |
 | [Engine Sniffer](#engine-sniffer-chart) | Inspect trigger/composite event charts when available. |
 | [AI Troubleshooting](#ai-troubleshooting) | Ask for help interpreting ECU evidence; information is sent to OpenAI. |
 
 Tabs and tools vary by connection mode, ECU firmware, and enabled features.
+
+## VE Autotune
+
+Connect to the ECU and make sure the working tune matches ECU RAM. Check that
+the wideband reads correctly and the target table is appropriate. Use steady
+operating conditions because the analysis does not compensate for sensor delay.
+
+1. Check the live readings and filter limits. A **Blocked** filter or missing
+   filter reading excludes the sample. Adjustable limits apply to this session.
+2. Select **Start**. All active VE tables collect samples together. Each uses
+   its own measured mixture and EGO correction. The number in parentheses is
+   the accepted sample count for the nearest cell.
+3. Select **Pause** and review every table. Highlighted cells have at least
+   ten samples. Hover to compare the original and proposed VE. Each pass limits
+   changes to 5% before rounding. **Reset** discards the session.
+4. **Apply all tables** asks for confirmation and sends the changes to Tuning
+   as one undoable edit. Automatic RAM writes can affect the running engine
+   immediately. Use Tuning's normal Write and Burn controls to finish.
+
+Leaving the tab pauses collection. Changing the tune clears the session.
 
 ## Messages
 
@@ -241,6 +262,24 @@ sharing, ask the assistant to **export a diagnostic case**. Review saved
 information before sharing it.
 
 <a id='digital-chart'></a>
+
+## Using your own AI assistant (MCP)
+
+The application includes an [MCP](https://modelcontextprotocol.io/) server, so
+an AI assistant such as Claude or Cursor can read live data, capture logs,
+work on Lua scripts and read or change the tune on your ECU.
+
+1. Connect to the ECU and choose **Tools > Switch to MCP mode**. The
+   application disconnects from the ECU, because only one program can use it at
+   a time.
+2. Press **Copy** and add the shown server entry to your assistant's MCP
+   configuration, then start or restart the assistant.
+3. When you are done, close the assistant's connection and press **Leave MCP
+   mode and return to tuning**. The application reconnects and reads the tune
+   again.
+
+Burn or discard unwritten changes before switching; the application asks if any
+are pending.
 
 ## Engine Sniffer chart
 
